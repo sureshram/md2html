@@ -1,0 +1,4 @@
+# Runtime dependencies for md2html.
+# Pin a major version to keep conversion output stable.
+Markdown>=3.5,<4.0
+Pygments>=2.17        # used by the codehilite extension for syntax classes

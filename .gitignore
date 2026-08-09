@@ -1,0 +1,10 @@
+# Virtual environment created by run.sh
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Locally generated previews/exports
+*.html
+!**/templates/*.html
